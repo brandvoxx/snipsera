@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hooksha-DA7/snipsera/releases"><img src="https://img.shields.io/github/v/release/hooksha-DA7/snipsera?include_prereleases&label=release&color=08707F" alt="Latest release"></a>
-  <a href="https://github.com/hooksha-DA7/snipsera/releases"><img src="https://img.shields.io/github/downloads/hooksha-DA7/snipsera/total?color=08707F" alt="Downloads"></a>
+  <a href="https://github.com/brandvoxx/snipsera/releases"><img src="https://img.shields.io/github/v/release/brandvoxx/snipsera?include_prereleases&label=release&color=08707F" alt="Latest release"></a>
+  <a href="https://github.com/brandvoxx/snipsera/releases"><img src="https://img.shields.io/github/downloads/brandvoxx/snipsera/total?color=08707F" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Windows%2011-x64-0F2233" alt="Windows 11 x64">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0F2233" alt="MIT licence"></a>
 </p>
@@ -26,7 +26,7 @@
 ## Download
 
 <!-- FRAMELET_DOWNLOADS_START -->
-[Get Snipsera from Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Download Snipsera (2.0.0)](https://github.com/hooksha-DA7/snipsera/releases/download/v2.0.0/Snipsera-2.0.0-setup-win-x64.exe) · [Portable ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v2.0.0/Snipsera-2.0.0-win-x64.zip) · [All releases](RELEASES.md)
+[Get Snipsera from Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Download Snipsera (2.0.0)](https://github.com/brandvoxx/snipsera/releases/download/v2.0.0/Snipsera-2.0.0-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v2.0.0/Snipsera-2.0.0-win-x64.zip) · [All releases](RELEASES.md)
 <!-- FRAMELET_DOWNLOADS_END -->
 
 **Microsoft Store** is the simplest way to install and keep Snipsera updated. The **EXE installer** from GitHub includes .NET; screen recording needs the [Microsoft Visual C++ x64 runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe), and setup offers it if it's missing. For the portable version, extract the whole ZIP and open **Snipsera.exe**.
@@ -87,7 +87,7 @@ To record, choose **Record screen**, pick a window, display or area, then **Reco
 
 ## Help
 
-[User guide](docs/USER-GUIDE.md) · [Recording help](docs/RECORDING.md) · [Updates and startup](docs/UPDATES-AND-STARTUP.md) · [Support](https://snipsera.com/support/) · [Report a problem](https://github.com/hooksha-DA7/snipsera/issues) · [Privacy](PRIVACY.md) · [Build from source](docs/DEVELOPMENT.md)
+[User guide](docs/USER-GUIDE.md) · [Recording help](docs/RECORDING.md) · [Updates and startup](docs/UPDATES-AND-STARTUP.md) · [Support](https://snipsera.com/support/) · [Report a problem](https://github.com/brandvoxx/snipsera/issues) · [Privacy](PRIVACY.md) · [Build from source](docs/DEVELOPMENT.md)
 
 In the app, **Settings > About** has the version and these links, and the tray menu has **Help and support**.
 

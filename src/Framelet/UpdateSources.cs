@@ -13,8 +13,8 @@ namespace Framelet;
 
 internal sealed class GitHubUpdateSource(HttpClient client) : IUpdateSource
 {
-    internal const string ReleasesApi = "https://api.github.com/repos/hooksha-DA7/snipsera/releases?per_page=100";
-    internal const string ReleasePrefix = "https://github.com/hooksha-DA7/snipsera/releases/tag/";
+    internal const string ReleasesApi = "https://api.github.com/repos/brandvoxx/snipsera/releases?per_page=100";
+    internal const string ReleasePrefix = "https://github.com/brandvoxx/snipsera/releases/tag/";
     public string Name => "GitHub releases";
     public async Task<UpdateOffer?> CheckAsync(string installedVersion, bool includePreviews, CancellationToken cancellation)
     {

@@ -35,4 +35,4 @@ Downloading through GitHub or Microsoft Store is subject to those services' poli
 
 ## Contact and changes
 
-Report privacy questions through [the project's issue tracker](https://github.com/hooksha-DA7/snipsera/issues). Do not attach private screenshots, recordings or personal information to a public issue. This policy will be updated if the app's data handling changes.
+Report privacy questions through [the project's issue tracker](https://github.com/brandvoxx/snipsera/issues). Do not attach private screenshots, recordings or personal information to a public issue. This policy will be updated if the app's data handling changes.

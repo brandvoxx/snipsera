@@ -1,10 +1,10 @@
 # Releases
 
-The official Snipsera release is [2.0.0](https://github.com/hooksha-DA7/snipsera/releases/tag/v2.0.0).
+The official Snipsera release is [2.0.0](https://github.com/brandvoxx/snipsera/releases/tag/v2.0.0).
 
 ## 2.0.0: Help, welcome and snipsera.com
 
-2026-11-28 · Release · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v2.0.0)
+2026-11-28 · Release · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v2.0.0)
 
 Snipsera now has a home at [snipsera.com](https://snipsera.com), and the app makes it easier to find help, get started and find your files.
 
@@ -23,13 +23,13 @@ Snipsera now has a home at [snipsera.com](https://snipsera.com), and the app mak
 
 ### Download
 
-[EXE installer](https://github.com/hooksha-DA7/snipsera/releases/download/v2.0.0/Snipsera-2.0.0-setup-win-x64.exe) · [Portable ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v2.0.0/Snipsera-2.0.0-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v2.0.0/Snipsera-2.0.0-source.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v2.0.0/SHA256SUMS.txt)
+[EXE installer](https://github.com/brandvoxx/snipsera/releases/download/v2.0.0/Snipsera-2.0.0-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v2.0.0/Snipsera-2.0.0-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v2.0.0/Snipsera-2.0.0-source.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v2.0.0/SHA256SUMS.txt)
 
 Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET is included. Quit an older copy from its tray menu first. The installer checks the Visual C++ x64 runtime needed for recording.
 
 ## 1.0.9: Live background preview
 
-2026-11-27 · Release · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v1.0.9)
+2026-11-27 · Release · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v1.0.9)
 
 See padding and rounded corners take shape while you adjust them.
 
@@ -42,13 +42,13 @@ See padding and rounded corners take shape while you adjust them.
 
 ### Download
 
-[EXE installer](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.9/Snipsera-1.0.9-setup-win-x64.exe) · [Portable ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.9/Snipsera-1.0.9-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.9/Snipsera-1.0.9-source.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.9/SHA256SUMS.txt)
+[EXE installer](https://github.com/brandvoxx/snipsera/releases/download/v1.0.9/Snipsera-1.0.9-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.9/Snipsera-1.0.9-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.9/Snipsera-1.0.9-source.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v1.0.9/SHA256SUMS.txt)
 
 Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET is included. Quit an older copy from its tray menu first. The installer checks the Visual C++ x64 runtime needed for recording.
 
 ## 1.0.8: A more capable screenshot editor
 
-2026-11-21 · Release · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v1.0.8)
+2026-11-21 · Release · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v1.0.8)
 
 Write directly on screenshots, rearrange annotations, combine images and add a background without leaving the editor.
 
@@ -78,13 +78,13 @@ Write directly on screenshots, rearrange annotations, combine images and add a b
 
 ### Download
 
-[EXE installer](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.8/Snipsera-1.0.8-setup-win-x64.exe) · [Portable ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.8/Snipsera-1.0.8-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.8/Snipsera-1.0.8-source.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.8/SHA256SUMS.txt)
+[EXE installer](https://github.com/brandvoxx/snipsera/releases/download/v1.0.8/Snipsera-1.0.8-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.8/Snipsera-1.0.8-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.8/Snipsera-1.0.8-source.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v1.0.8/SHA256SUMS.txt)
 
 Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET is included. Quit an older copy from its tray menu first. The installer checks the Visual C++ x64 runtime needed for recording.
 
 ## 1.0.8-preview.1: A more capable screenshot editor
 
-2026-11-21 · Preview · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v1.0.8-preview.1)
+2026-11-21 · Preview · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v1.0.8-preview.1)
 
 Write directly on screenshots, rearrange annotations, combine images and add a background without leaving the editor.
 
@@ -113,13 +113,13 @@ Write directly on screenshots, rearrange annotations, combine images and add a b
 
 ### Download
 
-[EXE installer](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.8-preview.1/Snipsera-1.0.8-preview.1-setup-win-x64.exe) · [Portable ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.8-preview.1/Snipsera-1.0.8-preview.1-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.8-preview.1/Snipsera-1.0.8-preview.1-source.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.8-preview.1/SHA256SUMS.txt)
+[EXE installer](https://github.com/brandvoxx/snipsera/releases/download/v1.0.8-preview.1/Snipsera-1.0.8-preview.1-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.8-preview.1/Snipsera-1.0.8-preview.1-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.8-preview.1/Snipsera-1.0.8-preview.1-source.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v1.0.8-preview.1/SHA256SUMS.txt)
 
 Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET is included. Quit an older copy from its tray menu first. The installer checks the Visual C++ x64 runtime needed for recording.
 
 ## 1.0.7: Layered screenshot previews
 
-2026-11-19 · Release · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v1.0.7-preview.2)
+2026-11-19 · Release · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v1.0.7-preview.2)
 
 Keep several screenshots close at hand, bring an earlier capture forward and clear previews once you have used them.
 
@@ -144,13 +144,13 @@ Keep several screenshots close at hand, bring an earlier capture forward and cle
 
 ### Download
 
-[EXE installer](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.7-preview.2/Snipsera-1.0.7-preview.2-setup-win-x64.exe) · [Portable ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.7-preview.2/Snipsera-1.0.7-preview.2-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.7-preview.2/Snipsera-1.0.7-preview.2-source.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.7-preview.2/SHA256SUMS.txt)
+[EXE installer](https://github.com/brandvoxx/snipsera/releases/download/v1.0.7-preview.2/Snipsera-1.0.7-preview.2-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.7-preview.2/Snipsera-1.0.7-preview.2-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.7-preview.2/Snipsera-1.0.7-preview.2-source.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v1.0.7-preview.2/SHA256SUMS.txt)
 
 Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET is included. Quit an older copy from its tray menu first. The installer checks the Visual C++ x64 runtime needed for recording.
 
 ## 1.0.6: Save folders, recording cards and new icons
 
-2026-11-06 · Release · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v1.0.6-preview.3)
+2026-11-06 · Release · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v1.0.6-preview.3)
 
 Choose where captures are saved, keep recordings beside your screenshots and adjust the capture bars to suit your desktop.
 
@@ -178,13 +178,13 @@ Choose where captures are saved, keep recordings beside your screenshots and adj
 
 ### Download
 
-[EXE installer](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.6-preview.3/Snipsera-1.0.6-preview.3-setup-win-x64.exe) · [Portable ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.6-preview.3/Snipsera-1.0.6-preview.3-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.6-preview.3/Snipsera-1.0.6-preview.3-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.6-preview.3/SHA256SUMS.txt)
+[EXE installer](https://github.com/brandvoxx/snipsera/releases/download/v1.0.6-preview.3/Snipsera-1.0.6-preview.3-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.6-preview.3/Snipsera-1.0.6-preview.3-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.6-preview.3/Snipsera-1.0.6-preview.3-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v1.0.6-preview.3/SHA256SUMS.txt)
 
 Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET is included. Quit an older copy from its tray menu first. The installer checks the Visual C++ x64 runtime needed for recording.
 
 ## 1.0.5: Update notices and Windows startup
 
-2026-11-05 · Release · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v1.0.5)
+2026-11-05 · Release · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v1.0.5)
 
 Get notified about new versions and choose whether Snipsera starts with Windows.
 
@@ -204,13 +204,13 @@ Get notified about new versions and choose whether Snipsera starts with Windows.
 
 ### Download
 
-[EXE installer](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.5/Snipsera-1.0.5-setup-win-x64.exe) · [Portable ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.5/Snipsera-1.0.5-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.5/Snipsera-1.0.5-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.5/SHA256SUMS.txt)
+[EXE installer](https://github.com/brandvoxx/snipsera/releases/download/v1.0.5/Snipsera-1.0.5-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.5/Snipsera-1.0.5-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.5/Snipsera-1.0.5-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v1.0.5/SHA256SUMS.txt)
 
 Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET is included. Quit an older copy from its tray menu first. The installer checks the Visual C++ x64 runtime needed for recording.
 
 ## 1.0.4: All-in-one screenshot capture
 
-2026-11-05 · Preview release · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v1.0.4)
+2026-11-05 · Preview release · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v1.0.4)
 
 Open every screenshot mode from one compact floating bar, using a shortcut you choose.
 
@@ -230,13 +230,13 @@ Open every screenshot mode from one compact floating bar, using a shortcut you c
 
 ### Download
 
-[EXE installer](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.4/Snipsera-1.0.4-setup-win-x64.exe) · [Portable ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.4/Snipsera-1.0.4-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.4/Snipsera-1.0.4-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.4/SHA256SUMS.txt)
+[EXE installer](https://github.com/brandvoxx/snipsera/releases/download/v1.0.4/Snipsera-1.0.4-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.4/Snipsera-1.0.4-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.4/Snipsera-1.0.4-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v1.0.4/SHA256SUMS.txt)
 
 Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET is included. Quit an older copy from its tray menu first. The installer checks the Visual C++ x64 runtime needed for recording.
 
 ## 1.0.3: Compact recording controls and faster GIFs
 
-2026-11-04 · Preview release · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v1.0.3)
+2026-11-04 · Preview release · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v1.0.3)
 
 Recording opens in compact floating controls, with separate Record GIF and Record Video buttons. Area selection is more precise, and Compact and Balanced GIFs finish faster.
 
@@ -259,13 +259,13 @@ Recording opens in compact floating controls, with separate Record GIF and Recor
 
 ### Download
 
-[EXE installer](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.3/Snipsera-1.0.3-setup-win-x64.exe) · [Portable ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.3/Snipsera-1.0.3-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.3/Snipsera-1.0.3-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.3/SHA256SUMS.txt)
+[EXE installer](https://github.com/brandvoxx/snipsera/releases/download/v1.0.3/Snipsera-1.0.3-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.3/Snipsera-1.0.3-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.3/Snipsera-1.0.3-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v1.0.3/SHA256SUMS.txt)
 
 Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET is included. Quit an older copy from its tray menu first. The installer checks the Visual C++ x64 runtime needed for recording.
 
 ## 1.0.2: Compact captures and automatic edit history
 
-2026-11-04 · Release · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v1.0.2-preview.2)
+2026-11-04 · Release · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v1.0.2-preview.2)
 
 Floating screenshots now sit closer together, and edits stay in history when you close the editor. Shortcut boxes record the keys you press, including Print Screen.
 
@@ -289,13 +289,13 @@ Floating screenshots now sit closer together, and edits stay in history when you
 
 ### Download
 
-[EXE installer](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.2-preview.2/Snipsera-1.0.2-preview.2-setup-win-x64.exe) · [Portable ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.2-preview.2/Snipsera-1.0.2-preview.2-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.2-preview.2/Snipsera-1.0.2-preview.2-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.2-preview.2/SHA256SUMS.txt)
+[EXE installer](https://github.com/brandvoxx/snipsera/releases/download/v1.0.2-preview.2/Snipsera-1.0.2-preview.2-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.2-preview.2/Snipsera-1.0.2-preview.2-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.2-preview.2/Snipsera-1.0.2-preview.2-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v1.0.2-preview.2/SHA256SUMS.txt)
 
 Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET is included. Quit an older copy from its tray menu first. The installer checks the Visual C++ x64 runtime needed for recording.
 
 ## 1.0.1-preview.1: Snipsera with a Windows installer
 
-2026-11-02 · Preview release · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v1.0.1-preview.1)
+2026-11-02 · Preview release · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v1.0.1-preview.1)
 
 Framelet is now Snipsera, with a Windows installer and the screenshot, annotation and recording tools in one download.
 
@@ -317,13 +317,13 @@ Framelet is now Snipsera, with a Windows installer and the screenshot, annotatio
 
 ### Download
 
-[EXE installer](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.1-preview.1/Snipsera-1.0.1-preview.1-setup-win-x64.exe) · [Portable ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.1-preview.1/Snipsera-1.0.1-preview.1-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.1-preview.1/Snipsera-1.0.1-preview.1-source.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.1-preview.1/SHA256SUMS.txt)
+[EXE installer](https://github.com/brandvoxx/snipsera/releases/download/v1.0.1-preview.1/Snipsera-1.0.1-preview.1-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.1-preview.1/Snipsera-1.0.1-preview.1-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v1.0.1-preview.1/Snipsera-1.0.1-preview.1-source.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v1.0.1-preview.1/SHA256SUMS.txt)
 
 Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET is included. Quit an older copy from its tray menu first. The installer checks the Visual C++ x64 runtime needed for recording.
 
 ## 0.7.0-preview.1: Screen recording
 
-2026-11-02 · Feature preview · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v0.7.0-preview.1)
+2026-11-02 · Feature preview · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v0.7.0-preview.1)
 
 Record your screen as a video or GIF, with optional audio and cursor highlighting.
 
@@ -339,13 +339,13 @@ Preview: enable Do not disturb manually in Windows. MP4 audio uses the default W
 
 ### Download
 
-[Windows ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.7.0-preview.1/Framelet-0.7.0-preview.1-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.7.0-preview.1/Framelet-0.7.0-preview.1-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v0.7.0-preview.1/SHA256SUMS.txt)
+[Windows ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.7.0-preview.1/Framelet-0.7.0-preview.1-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.7.0-preview.1/Framelet-0.7.0-preview.1-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v0.7.0-preview.1/SHA256SUMS.txt)
 
 Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.
 
 ## 0.6.0: Scrolling capture and temporary hiding
 
-2026-11-02 · Feature release and bug fixes · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v0.6.0)
+2026-11-02 · Feature release and bug fixes · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v0.6.0)
 
 Capture scrolling pages and hide your floating screenshots when you need the space.
 
@@ -370,13 +370,13 @@ For scrolling capture, leave fixed headers and scrollbars outside the selection 
 
 ### Download
 
-[Windows ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.6.0/Framelet-0.6.0-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.6.0/Framelet-0.6.0-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v0.6.0/SHA256SUMS.txt)
+[Windows ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.6.0/Framelet-0.6.0-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.6.0/Framelet-0.6.0-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v0.6.0/SHA256SUMS.txt)
 
 Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.
 
 ## 0.6.0-preview.4: Temporarily hide previews and pins
 
-2026-11-01 · Feature preview · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v0.6.0-preview.4)
+2026-11-01 · Feature preview · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v0.6.0-preview.4)
 
 Clear the floating images out of your way, then bring them back when you need them.
 
@@ -396,13 +396,13 @@ Experimental: hide/restore has passed automated and off-screen rendering checks,
 
 ### Download
 
-[Windows ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.6.0-preview.4/Framelet-0.6.0-preview.4-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.6.0-preview.4/Framelet-0.6.0-preview.4-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v0.6.0-preview.4/SHA256SUMS.txt)
+[Windows ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.6.0-preview.4/Framelet-0.6.0-preview.4-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.6.0-preview.4/Framelet-0.6.0-preview.4-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v0.6.0-preview.4/SHA256SUMS.txt)
 
 Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.
 
 ## 0.6.0-preview.3: Scrolling reliability fixes
 
-2026-11-01 · Bug-fix preview · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v0.6.0-preview.3)
+2026-11-01 · Bug-fix preview · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v0.6.0-preview.3)
 
 Updates to reduce repeated overlap warnings and improve Auto-scroll in Chrome.
 
@@ -423,13 +423,13 @@ Experimental: automated scrolling checks pass, but these changes have not yet be
 
 ### Download
 
-[Windows ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.6.0-preview.3/Framelet-0.6.0-preview.3-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.6.0-preview.3/Framelet-0.6.0-preview.3-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v0.6.0-preview.3/SHA256SUMS.txt)
+[Windows ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.6.0-preview.3/Framelet-0.6.0-preview.3-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.6.0-preview.3/Framelet-0.6.0-preview.3-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v0.6.0-preview.3/SHA256SUMS.txt)
 
 Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.
 
 ## 0.6.0-preview.2: Scrolling capture
 
-2026-11-01 · Feature preview · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v0.6.0-preview.2)
+2026-11-01 · Feature preview · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v0.6.0-preview.2)
 
 Capture a page or document that is taller than the screen.
 
@@ -443,13 +443,13 @@ Early preview. Overlap warnings and Chrome Auto-scroll failures were reported; p
 
 ### Download
 
-[Windows ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.6.0-preview.2/Framelet-0.6.0-preview-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.6.0-preview.2/Framelet-0.6.0-preview-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v0.6.0-preview.2/SHA256SUMS.txt)
+[Windows ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.6.0-preview.2/Framelet-0.6.0-preview-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.6.0-preview.2/Framelet-0.6.0-preview-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v0.6.0-preview.2/SHA256SUMS.txt)
 
 Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.
 
 ## 0.5.2: Controls back on the image
 
-2026-11-01 · Interface correction and bug fixes · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v0.5.2)
+2026-11-01 · Interface correction and bug fixes · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v0.5.2)
 
 Copy, Save, Pin and the other floating actions are back on the screenshot itself.
 
@@ -467,13 +467,13 @@ Recommended for capture and annotation. This is the last build tested on a real 
 
 ### Download
 
-[Windows ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.5.2/Framelet-0.5.2-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.5.2/Framelet-0.5.2-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v0.5.2/SHA256SUMS.txt)
+[Windows ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.5.2/Framelet-0.5.2-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.5.2/Framelet-0.5.2-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v0.5.2/SHA256SUMS.txt)
 
 Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.
 
 ## 0.5.1: Preview and pin sizing fixes
 
-2026-10-31 · Bug-fix and interface update · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v0.5.1)
+2026-10-31 · Bug-fix and interface update · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v0.5.1)
 
 Previews and pins use the same size limits, and Pin/Unpin acts on the image you clicked.
 
@@ -491,13 +491,13 @@ Superseded by 0.5.2, which returns the controls to the image. Use 0.5.2 for the 
 
 ### Download
 
-[Windows ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.5.1/Framelet-0.5.1-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.5.1/Framelet-0.5.1-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v0.5.1/SHA256SUMS.txt)
+[Windows ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.5.1/Framelet-0.5.1-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.5.1/Framelet-0.5.1-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v0.5.1/SHA256SUMS.txt)
 
 Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.
 
 ## 0.5.0: Four arrow styles and repeated captures
 
-2026-10-31 · Feature and bug-fix release · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v0.5.0)
+2026-10-31 · Feature and bug-fix release · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v0.5.0)
 
 More annotation choices, smoother floating images and fixes for taking another screenshot while the last one is still open.
 
@@ -521,13 +521,13 @@ More annotation choices, smoother floating images and fixes for taking another s
 
 ### Download
 
-[Windows ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.5.0/Framelet-0.5.0-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.5.0/Framelet-0.5.0-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v0.5.0/SHA256SUMS.txt)
+[Windows ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.5.0/Framelet-0.5.0-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.5.0/Framelet-0.5.0-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v0.5.0/SHA256SUMS.txt)
 
 Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.
 
 ## 0.4.1: Easier capture buttons
 
-2026-10-31 · Interface improvement · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v0.4.1)
+2026-10-31 · Interface improvement · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v0.4.1)
 
 Capture actions on the home screen are easier to find and click.
 
@@ -538,13 +538,13 @@ Capture actions on the home screen are easier to find and click.
 
 ### Download
 
-[Windows ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.4.1/Framelet-0.4.1-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.4.1/Framelet-0.4.1-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v0.4.1/SHA256SUMS.txt)
+[Windows ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.4.1/Framelet-0.4.1-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.4.1/Framelet-0.4.1-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v0.4.1/SHA256SUMS.txt)
 
 Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.
 
 ## 0.4.0: Windows 11 styling and drag and drop
 
-2026-10-31 · Feature and interface update · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v0.4.0)
+2026-10-31 · Feature and interface update · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v0.4.0)
 
 Framelet follows Windows light/dark mode and adds drag and drop for screenshots.
 
@@ -566,13 +566,13 @@ Framelet follows Windows light/dark mode and adds drag and drop for screenshots.
 
 ### Download
 
-[Windows ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.4.0/Framelet-0.4.0-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.4.0/Framelet-0.4.0-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v0.4.0/SHA256SUMS.txt)
+[Windows ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.4.0/Framelet-0.4.0-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.4.0/Framelet-0.4.0-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v0.4.0/SHA256SUMS.txt)
 
 Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.
 
 ## 0.3.0: Smaller previews and a compact editor
 
-2026-10-30 · Interface update · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v0.3.0)
+2026-10-30 · Interface update · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v0.3.0)
 
 Previews and pins take up less room, and the editor puts its tools in a compact horizontal toolbar.
 
@@ -591,13 +591,13 @@ Previews and pins take up less room, and the editor puts its tools in a compact 
 
 ### Download
 
-[Windows ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.3.0/Framelet-0.3.0-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.3.0/Framelet-0.3.0-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v0.3.0/SHA256SUMS.txt)
+[Windows ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.3.0/Framelet-0.3.0-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.3.0/Framelet-0.3.0-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v0.3.0/SHA256SUMS.txt)
 
 Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.
 
 ## 0.2.0: Annotations and image editing
 
-2026-10-30 · Feature release · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v0.2.0)
+2026-10-30 · Feature release · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v0.2.0)
 
 Screenshots can now be annotated and edited before you share them.
 
@@ -617,13 +617,13 @@ Projects keep the original image and editable layers. To share a masked image, e
 
 ### Download
 
-[Windows ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.2.0/Framelet-0.2.0-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.2.0/Framelet-0.2.0-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v0.2.0/SHA256SUMS.txt)
+[Windows ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.2.0/Framelet-0.2.0-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.2.0/Framelet-0.2.0-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v0.2.0/SHA256SUMS.txt)
 
 Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.
 
 ## 0.1.0: First release
 
-2026-10-30 · First release · [Release page](https://github.com/hooksha-DA7/snipsera/releases/tag/v0.1.0)
+2026-10-30 · First release · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v0.1.0)
 
 Capture a screenshot, copy or save it, and keep references pinned beside your work.
 
@@ -636,6 +636,6 @@ Capture a screenshot, copy or save it, and keep references pinned beside your wo
 
 ### Download
 
-[Windows ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.1.0/Framelet-0.1.0-win-x64.zip) · [Source ZIP](https://github.com/hooksha-DA7/snipsera/releases/download/v0.1.0/Framelet-0.1.0-source.zip) · [Checksums](https://github.com/hooksha-DA7/snipsera/releases/download/v0.1.0/SHA256SUMS.txt)
+[Windows ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.1.0/Framelet-0.1.0-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v0.1.0/Framelet-0.1.0-source.zip) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v0.1.0/SHA256SUMS.txt)
 
 Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.

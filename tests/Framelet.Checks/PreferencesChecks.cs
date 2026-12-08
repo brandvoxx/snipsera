@@ -135,7 +135,7 @@ internal static class PreferencesChecks
         Test("Release destinations are constructed from the owned repository, not feed URLs", () =>
         {
             var offer = GitHubUpdateSource.Select(Feed(("v1.0.6", false, false, true)), "1.0.5", true);
-            Require(offer?.Url == "https://github.com/hooksha-DA7/snipsera/releases/tag/v1.0.6", "Feed URL was trusted");
+            Require(offer?.Url == "https://github.com/brandvoxx/snipsera/releases/tag/v1.0.6", "Feed URL was trusted");
         });
         Test("Malformed release data is an error, never an up-to-date result", () =>
         {

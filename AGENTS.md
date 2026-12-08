@@ -1,6 +1,6 @@
 # Snipsera project workflow
 
-- Personal public repository: https://github.com/hooksha-DA7/snipsera. Keep Snipsera isolated from the parent workspace and other projects.
+- Personal public repository: https://github.com/brandvoxx/snipsera. Keep Snipsera isolated from the parent workspace and other projects.
 - Use per-command Git identity overrides for this personal repository: `user.name=hooksha-DA7`, `user.email=72675037+hooksha-DA7@users.noreply.github.com`. Leave the user's global Git identity unchanged.
 - The user requested a chronological version/download log and continued version publishing. For future delivered versions, maintain `releases/catalog.json`, curated notes, `RELEASES.md`, source tags and GitHub Releases using `docs/RELEASING.md`. Use a fresh version and preserve published assets.
 - Preserve the on-image controls and same-window Pin/Unpin. Routine mechanical checking must not become an unsolicited redesign.

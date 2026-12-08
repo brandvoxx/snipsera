@@ -47,7 +47,7 @@ internal static class AboutWelcomeChecks
             foreach (string link in links)
             {
                 var uri = new Uri(link);
-                Require(uri.Scheme == "https" && (uri.Host == "snipsera.com" || link.StartsWith("https://github.com/hooksha-DA7/snipsera", StringComparison.Ordinal)), "Unexpected link " + link);
+                Require(uri.Scheme == "https" && (uri.Host == "snipsera.com" || link.StartsWith("https://github.com/brandvoxx/snipsera", StringComparison.Ordinal)), "Unexpected link " + link);
                 Require(WebLinks.IsKnown(link), "Link not allowed " + link);
             }
             Require(!WebLinks.IsKnown("https://example.com/") && !WebLinks.IsKnown("file:///C:/Windows/notepad.exe"), "Unknown link allowed");

@@ -7,7 +7,7 @@
     "bytes": 80356443,
     "fallback": {
       "name": "Snipsera-1.0.6-preview.3-win-x64.zip",
-      "url": "https://github.com/hooksha-DA7/snipsera/releases/download/v1.0.6-preview.3/Snipsera-1.0.6-preview.3-win-x64.zip",
+      "url": "https://github.com/brandvoxx/snipsera/releases/download/v1.0.6-preview.3/Snipsera-1.0.6-preview.3-win-x64.zip",
       "sha256": "d0ddabdbc20e73b9184aebacaf9bedfc9c5fa077f03c6192dbcf7c71e78a90b1",
       "bytes": 159443750,
       "member_prefix": "Snipsera-1.0.6-preview.3-win-x64/encoder"

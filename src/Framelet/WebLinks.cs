@@ -10,8 +10,8 @@ public static class WebLinks
     public const string ReleaseNotes = "https://snipsera.com/releases/";
     public const string Support = "https://snipsera.com/support/";
     public const string Privacy = "https://snipsera.com/privacy/";
-    public const string Source = "https://github.com/hooksha-DA7/snipsera";
-    public const string License = "https://github.com/hooksha-DA7/snipsera/blob/main/LICENSE";
+    public const string Source = "https://github.com/brandvoxx/snipsera";
+    public const string License = "https://github.com/brandvoxx/snipsera/blob/main/LICENSE";
 
     private static readonly string[] Allowed = [Website, ReleaseNotes, Support, Privacy, Source, License];
 

@@ -12,7 +12,7 @@ Snipsera is the new name for Framelet. The current candidate is **1.0.1-preview.
 
 ## Repository and Store
 
-The personal repository is [hooksha-DA7/snipsera](https://github.com/hooksha-DA7/snipsera). GitHub redirects the old repository URL; do not create a new repository at the old location. Historical asset basenames and bytes are preserved.
+The personal repository is [brandvoxx/snipsera](https://github.com/brandvoxx/snipsera). GitHub redirects the old repository URL; do not create a new repository at the old location. Historical asset basenames and bytes are preserved.
 
 The Microsoft Store name was reserved on 2 November 2026 under the personal publisher. Product ID: **9NFL9VHL8GKV**. The assigned package identity is recorded in `packaging/store-identity.json`. The product is a draft; reservation is not publication, certification or signing.
 
