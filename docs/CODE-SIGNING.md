@@ -6,7 +6,7 @@ Microsoft Store uses a separate package identity and signs accepted MSIX package
 
 ## Maintainer and approvals
 
-The personal project maintainer is [hooksha-DA7](https://github.com/hooksha-DA7). The maintainer owns source changes, reviews outside contributions and approves signing requests and releases. Signing access must use multi-factor authentication. Release signing must be approved by the maintainer; it must never run on a pull request or an unreviewed branch.
+The personal project maintainer is [brandvoxx](https://github.com/brandvoxx). The maintainer owns source changes, reviews outside contributions and approves signing requests and releases. Signing access must use multi-factor authentication. Release signing must be approved by the maintainer; it must never run on a pull request or an unreviewed branch.
 
 ## Build and signing policy
 

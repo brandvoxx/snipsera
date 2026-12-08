@@ -22,7 +22,7 @@ Configure these in the protected **release-signing** GitHub environment:
 | SIGNPATH_INSTALLER_CONFIGURATION | Variable; actual configured installer artifact slug |
 | SIGNPATH_EXPECTED_PUBLISHER | Variable; exact approved certificate subject |
 
-Restrict the environment to release tags and require approval from hooksha-DA7. Keep multi-factor authentication enabled on the maintainer's source and signing accounts. Install the SignPath GitHub App only with the repository access approved during setup. No signing token is present merely because this workflow exists.
+Restrict the environment to release tags and require approval from brandvoxx. Keep multi-factor authentication enabled on the maintainer's source and signing accounts. Install the SignPath GitHub App only with the repository access approved during setup. No signing token is present merely because this workflow exists.
 
 ## Run the signed build
 

@@ -66,7 +66,7 @@ References: [GitHub repository creation](https://cli.github.com/manual/gh_repo_c
 
 ## Repository ownership and public copy
 
-The personal owner is **hooksha-DA7** (user ID 72675037). Verify `gh api user --jq .login` before publishing. Do not change the user's global Git identity; use per-command overrides `git -c user.name=hooksha-DA7 -c user.email=72675037+hooksha-DA7@users.noreply.github.com ...` for personal commits.
+The personal owner is **brandvoxx** (user ID 72675037). Verify `gh api user --jq .login` before publishing. Do not change the user's global Git identity; use per-command overrides `git -c user.name=brandvoxx -c user.email=72675037+brandvoxx@users.noreply.github.com ...` for personal commits.
 
 The README is the app's front door: explain the tool, installation and the basic workflow. Keep detailed instructions in USER-GUIDE.md and development/verification details in the other docs. For every release, write the actual product changes under Added, Improved or Fixed and identify previews or known issues. Edit the catalog first, then regenerate the public files. Preserve existing binaries, tags and asset checksums when correcting release descriptions.
 
