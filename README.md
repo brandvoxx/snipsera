@@ -93,6 +93,10 @@ In the app, **Settings > About** has the version and these links, and the tray m
 
 Snipsera is the new name for Framelet; older Framelet downloads remain in the [release history](RELEASES.md). It's an independent Windows app inspired by CleanShot's workflow and is not affiliated with CleanShot.
 
+## Help Snipsera grow
+
+If Snipsera saves you time, star the repo at the top of this page. Stars help more Windows users find it. Bug reports and feature ideas are welcome in [Issues](https://github.com/brandvoxx/snipsera/issues).
+
 ## Licence
 
 Snipsera's own code is available under the [MIT licence](LICENSE). Bundled third-party components retain their [respective licences](THIRD-PARTY.md).
