@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repository": "brandvoxx/snipsera",
   "imported_on": "2026-11-01",
-  "verified_baseline": "v2.0.0",
-  "latest_preview": "v2.0.1",
+  "verified_baseline": "v2.0.1",
+  "latest_preview": null,
   "releases": [
     {
       "version": "0.1.0",
@@ -1462,7 +1462,7 @@
       "title": "Help, welcome and snipsera.com",
       "status": "release",
       "prerelease": false,
-      "latest": true,
+      "latest": false,
       "notes": "releases/notes/v2.0.0.md",
       "release_url": "https://github.com/brandvoxx/snipsera/releases/tag/v2.0.0",
       "kind": "Release",
@@ -1541,12 +1541,12 @@
       "product": "Snipsera",
       "build_date": "2026-12-11",
       "title": "New GitHub address",
-      "status": "preview",
-      "prerelease": true,
-      "latest": false,
+      "status": "release",
+      "prerelease": false,
+      "latest": true,
       "notes": "releases/notes/v2.0.1.md",
       "release_url": "https://github.com/brandvoxx/snipsera/releases/tag/v2.0.1",
-      "kind": "Preview",
+      "kind": "Release",
       "intro": "Snipsera's GitHub project moved to [github.com/brandvoxx/snipsera](https://github.com/brandvoxx/snipsera). This update makes update checks and links use the new address.",
       "changes": {
         "Fixed": [
@@ -1557,9 +1557,9 @@
           "The installer, the app and the Windows installed apps list now show brandvoxx as the publisher."
         ]
       },
-      "notice": "**Preview with an unsigned GitHub installer and portable ZIP.** Windows may warn when downloading or starting them. This build stays a preview until Microsoft approves its matching 2.0.1 update. The [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) offers the current approved version. Store signing does not sign the GitHub installer. Live desktop capture/input, Chrome scrolling, native drag-and-drop, clipboard transfer, material/DPI appearance and final clean Windows 11/installed-MSIX acceptance remain pending. The unsigned MSIX is for Store submission only.",
+      "notice": "**The GitHub installer and portable ZIP are unsigned.** Windows may warn when downloading or starting them. The matching update is available from [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV). Store signing does not sign the GitHub installer. Live desktop capture/input, Chrome scrolling, native drag-and-drop, clipboard transfer, material/DPI appearance and final clean Windows 11/installed-MSIX acceptance remain pending. The unsigned MSIX is for Store submission only.",
       "verification": "The hosted workflow built the exact EXE, MSIX and source candidates, ran the focused release checks, verified contents and source parity, and tested install, upgrade and startup cleanup on a fresh Windows runner. The downloaded candidates matched the workflow artifact digest and their checksum list, and 61 Python release checks passed locally. Partner Center validated the MSIX in Submission 10.",
-      "signing_status": "unsigned-preview",
+      "signing_status": "unsigned",
       "source_commit": "18e3236db1c147824f6f5484c11a2be35ee2cd27",
       "build_workflow": "https://github.com/brandvoxx/snipsera/actions/runs/48726039972",
       "assets": [
@@ -1591,8 +1591,8 @@
         "sha256": "fdd5628f5be6f18ccc3cc51a9c065c337f9d4b3b6b2dec1d135eaf6b12227234"
       },
       "store_submission_status": {
-        "status": "in-certification",
-        "stage": "certification",
+        "status": "published",
+        "stage": "Published; available in Microsoft Store",
         "product_id": "9NFL9VHL8GKV",
         "submission_id": "1152921505702674930",
         "submission_number": 10,
@@ -1602,7 +1602,23 @@
         "source_url": "https://partner.microsoft.com/en-us/dashboard/products/9NFL9VHL8GKV/overview",
         "submitted_date": "2026-12-11"
       },
-      "store_url": "https://apps.microsoft.com/detail/9NFL9VHL8GKV"
+      "store_url": "https://apps.microsoft.com/detail/9NFL9VHL8GKV",
+      "store_approval": {
+        "status": "approved",
+        "product_id": "9NFL9VHL8GKV",
+        "submission_id": "1152921505702674930",
+        "package_version": "2.0.1.0",
+        "package_sha256": "fdd5628f5be6f18ccc3cc51a9c065c337f9d4b3b6b2dec1d135eaf6b12227234",
+        "source_commit": "18e3236db1c147824f6f5484c11a2be35ee2cd27",
+        "verified_date": "2026-12-11",
+        "source_url": "https://partner.microsoft.com/en-us/dashboard/products/9NFL9VHL8GKV/overview",
+        "observed_live": {
+          "source": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9NFL9VHL8GKV&market=US&languages=en-US",
+          "package_full_name": "Mo7.Snipsera_2.0.1.0_x64__v9d4h91ab3gtm",
+          "last_modified": "2026-12-11T06:46:06Z",
+          "note": "Submission 10 is the only submission with MSIX 2.0.1.0; Partner Center was not reachable when this was recorded."
+        }
+      }
     }
   ],
   "product": "Snipsera",
