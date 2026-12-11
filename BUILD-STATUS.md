@@ -1,5 +1,11 @@
 # Snipsera build status
 
+## 2.0.1 candidate: new GitHub address
+
+The GitHub account that owns Snipsera was renamed from hooksha-DA7 to brandvoxx on 2026-12-08. GitHub installations now check for updates at `https://api.github.com/repos/brandvoxx/snipsera/releases`, and the in-app source and licence links open `github.com/brandvoxx/snipsera`. GitHub answers the old API address with a redirect that the update client does not follow, so GitHub installations of 2.0.0 and earlier cannot see this update and need one manual download. The installer, executable and copyright now name brandvoxx as the publisher. Microsoft Store installations update through the Store and are not affected; the Store package identity is unchanged.
+
+This build stays a preview until Microsoft approves its matching Store update. The EXE remains unsigned; the unsigned MSIX is submission-only. Local desktop/input, live Chrome/clipboard/drag-and-drop, material/DPI appearance and final clean Windows 11/installed-MSIX acceptance remain pending.
+
 ## 2.0.0 release: About, help links and first-run welcome
 
 **Settings → About** shows the installed version with links to snipsera.com, release notes, support, the privacy policy, source code and licence. The tray menu adds **Help and support** and **About Snipsera**, and an update notice in Settings adds **See what's new**. Links are fixed HTTPS addresses opened in the default browser; the app sends nothing.
