@@ -2,6 +2,21 @@
 
 [Downloads and release notes](RELEASES.md)
 
+## 2.0.1 — 2026-12-11
+
+Preview. Snipsera's GitHub project moved to [github.com/brandvoxx/snipsera](https://github.com/brandvoxx/snipsera). This update makes update checks and links use the new address.
+
+### Improved
+
+- The installer, the app and the Windows installed apps list now show brandvoxx as the publisher.
+
+### Fixed
+
+- GitHub installations check for updates at the new project address again. Copies of 2.0.0 and earlier from GitHub can't see new versions after the move, so download 2.0.1 once from [snipsera.com](https://snipsera.com) or this page.
+- The source code and licence links in Settings > About open the new GitHub address directly.
+
+**Preview with an unsigned GitHub installer and portable ZIP.** Windows may warn when downloading or starting them. This build stays a preview until Microsoft approves its matching 2.0.1 update. The [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) offers the current approved version. Store signing does not sign the GitHub installer. Live desktop capture/input, Chrome scrolling, native drag-and-drop, clipboard transfer, material/DPI appearance and final clean Windows 11/installed-MSIX acceptance remain pending. The unsigned MSIX is for Store submission only.
+
 ## 2.0.0 — 2026-11-28
 
 Release. Snipsera now has a home at [snipsera.com](https://snipsera.com), and the app makes it easier to find help, get started and find your files.

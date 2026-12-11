@@ -3,7 +3,7 @@
   "repository": "brandvoxx/snipsera",
   "imported_on": "2026-11-01",
   "verified_baseline": "v2.0.0",
-  "latest_preview": null,
+  "latest_preview": "v2.0.1",
   "releases": [
     {
       "version": "0.1.0",
@@ -1534,6 +1534,63 @@
         "verified_date": "2026-11-28",
         "source_url": "https://partner.microsoft.com/en-us/dashboard/products/9NFL9VHL8GKV/overview"
       }
+    },
+    {
+      "version": "2.0.1",
+      "tag": "v2.0.1",
+      "product": "Snipsera",
+      "build_date": "2026-12-11",
+      "title": "New GitHub address",
+      "status": "preview",
+      "prerelease": true,
+      "latest": false,
+      "notes": "releases/notes/v2.0.1.md",
+      "release_url": "https://github.com/brandvoxx/snipsera/releases/tag/v2.0.1",
+      "kind": "Preview",
+      "intro": "Snipsera's GitHub project moved to [github.com/brandvoxx/snipsera](https://github.com/brandvoxx/snipsera). This update makes update checks and links use the new address.",
+      "changes": {
+        "Fixed": [
+          "GitHub installations check for updates at the new project address again. Copies of 2.0.0 and earlier from GitHub can't see new versions after the move, so download 2.0.1 once from [snipsera.com](https://snipsera.com) or this page.",
+          "The source code and licence links in Settings > About open the new GitHub address directly."
+        ],
+        "Improved": [
+          "The installer, the app and the Windows installed apps list now show brandvoxx as the publisher."
+        ]
+      },
+      "notice": "**Preview with an unsigned GitHub installer and portable ZIP.** Windows may warn when downloading or starting them. This build stays a preview until Microsoft approves its matching 2.0.1 update. The [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) offers the current approved version. Store signing does not sign the GitHub installer. Live desktop capture/input, Chrome scrolling, native drag-and-drop, clipboard transfer, material/DPI appearance and final clean Windows 11/installed-MSIX acceptance remain pending. The unsigned MSIX is for Store submission only.",
+      "verification": "The hosted workflow built the exact EXE, MSIX and source candidates, ran the focused release checks, verified contents and source parity, and tested install, upgrade and startup cleanup on a fresh Windows runner. The downloaded candidates matched the workflow artifact digest and their checksum list, and 61 Python release checks passed locally.",
+      "signing_status": "unsigned-preview",
+      "source_commit": "18e3236db1c147824f6f5484c11a2be35ee2cd27",
+      "build_workflow": "https://github.com/brandvoxx/snipsera/actions/runs/48726039972",
+      "assets": [
+        {
+          "name": "Snipsera-2.0.1-setup-win-x64.exe",
+          "bytes": 134089508,
+          "sha256": "50e9d83b85887bd842d84174e3c673f27a3d74e26d361823b52212b48168e8d0",
+          "role": "installer-x64",
+          "url": "https://github.com/brandvoxx/snipsera/releases/download/v2.0.1/Snipsera-2.0.1-setup-win-x64.exe"
+        },
+        {
+          "name": "Snipsera-2.0.1-source.zip",
+          "bytes": 3229213,
+          "sha256": "f63846f9a30df0f1e6e4c2251f4dd32a661a2455223d892f714fea9b9eb396e7",
+          "role": "source",
+          "url": "https://github.com/brandvoxx/snipsera/releases/download/v2.0.1/Snipsera-2.0.1-source.zip"
+        },
+        {
+          "name": "Snipsera-2.0.1-win-x64.zip",
+          "bytes": 159504080,
+          "sha256": "ae141c6059b50ba65c91f27c9c54ba0a80564168fd30749125dde572fa3f46d9",
+          "role": "windows-x64",
+          "url": "https://github.com/brandvoxx/snipsera/releases/download/v2.0.1/Snipsera-2.0.1-win-x64.zip"
+        }
+      ],
+      "store_submission": {
+        "name": "Snipsera-2.0.1.msix",
+        "bytes": 159053987,
+        "sha256": "fdd5628f5be6f18ccc3cc51a9c065c337f9d4b3b6b2dec1d135eaf6b12227234"
+      },
+      "store_url": "https://apps.microsoft.com/detail/9NFL9VHL8GKV"
     }
   ],
   "product": "Snipsera",
