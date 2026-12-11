@@ -1558,7 +1558,7 @@
         ]
       },
       "notice": "**Preview with an unsigned GitHub installer and portable ZIP.** Windows may warn when downloading or starting them. This build stays a preview until Microsoft approves its matching 2.0.1 update. The [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) offers the current approved version. Store signing does not sign the GitHub installer. Live desktop capture/input, Chrome scrolling, native drag-and-drop, clipboard transfer, material/DPI appearance and final clean Windows 11/installed-MSIX acceptance remain pending. The unsigned MSIX is for Store submission only.",
-      "verification": "The hosted workflow built the exact EXE, MSIX and source candidates, ran the focused release checks, verified contents and source parity, and tested install, upgrade and startup cleanup on a fresh Windows runner. The downloaded candidates matched the workflow artifact digest and their checksum list, and 61 Python release checks passed locally.",
+      "verification": "The hosted workflow built the exact EXE, MSIX and source candidates, ran the focused release checks, verified contents and source parity, and tested install, upgrade and startup cleanup on a fresh Windows runner. The downloaded candidates matched the workflow artifact digest and their checksum list, and 61 Python release checks passed locally. Partner Center validated the MSIX in Submission 10.",
       "signing_status": "unsigned-preview",
       "source_commit": "18e3236db1c147824f6f5484c11a2be35ee2cd27",
       "build_workflow": "https://github.com/brandvoxx/snipsera/actions/runs/48726039972",
@@ -1589,6 +1589,18 @@
         "name": "Snipsera-2.0.1.msix",
         "bytes": 159053987,
         "sha256": "fdd5628f5be6f18ccc3cc51a9c065c337f9d4b3b6b2dec1d135eaf6b12227234"
+      },
+      "store_submission_status": {
+        "status": "in-certification",
+        "stage": "certification",
+        "product_id": "9NFL9VHL8GKV",
+        "submission_id": "1152921505702674930",
+        "submission_number": 10,
+        "package_version": "2.0.1.0",
+        "verified_date": "2026-12-11",
+        "publishing": "automatic after certification",
+        "source_url": "https://partner.microsoft.com/en-us/dashboard/products/9NFL9VHL8GKV/overview",
+        "submitted_date": "2026-12-11"
       },
       "store_url": "https://apps.microsoft.com/detail/9NFL9VHL8GKV"
     }
