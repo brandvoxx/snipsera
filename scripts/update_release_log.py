@@ -1,5 +1,6 @@
 """Render the changelog, release notes and download links from the release catalog."""
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -64,7 +65,9 @@ def release_body(catalog, entry):
     lines += change_sections(entry)
     if entry.get("notice"):
         lines += [entry["notice"], ""]
-    instructions = ("Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET is included. Quit an older copy from its tray menu first. The installer checks the Visual C++ x64 runtime needed for recording."
+    bundles_cpp_runtime = tuple(int(part) for part in re.match(r"(\d+)\.(\d+)\.(\d+)", entry["version"]).groups()) >= (2, 0, 2)
+    instructions = (("Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET and the Visual C++ runtime that recording uses are included. Quit an older copy from its tray menu first."
+                     if bundles_cpp_runtime else "Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET is included. Quit an older copy from its tray menu first. The installer checks the Visual C++ x64 runtime needed for recording.")
                     if entry.get("product") == "Snipsera" else "Extract the Windows ZIP and open **Framelet.exe**. Requires Windows 11 x64 and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Quit any older Framelet copy from its tray menu first.")
     lines += ["### Download", "", download_links(catalog, entry), "", instructions, ""]
     return lines

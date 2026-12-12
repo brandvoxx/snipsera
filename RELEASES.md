@@ -1,6 +1,28 @@
 # Releases
 
-The official Snipsera release is [2.0.1](https://github.com/brandvoxx/snipsera/releases/tag/v2.0.1).
+The official Snipsera release is [2.0.1](https://github.com/brandvoxx/snipsera/releases/tag/v2.0.1). The latest preview is [2.0.2](https://github.com/brandvoxx/snipsera/releases/tag/v2.0.2).
+
+## 2.0.2: Visual C++ runtime included
+
+2026-12-12 · Preview · [Release page](https://github.com/brandvoxx/snipsera/releases/tag/v2.0.2)
+
+The GitHub installer and portable ZIP now include the Microsoft Visual C++ runtime that screen recording uses, so there's nothing else to install.
+
+### Improved
+
+- The GitHub installer and portable ZIP include the Microsoft Visual C++ runtime that screen recording needs. You no longer install it separately, and setup no longer stops to ask for it.
+
+### Fixed
+
+- Silent installs of the GitHub installer, including installs through package managers such as winget, no longer wait on a hidden prompt when the Visual C++ runtime is missing.
+
+**Preview with an unsigned GitHub installer and portable ZIP.** Windows may warn when downloading or starting them. This build stays a preview until Microsoft approves its matching 2.0.2 update. The [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) offers the current approved version. Store signing does not sign the GitHub installer. Live desktop capture/input, Chrome scrolling, native drag-and-drop, clipboard transfer, material/DPI appearance and final clean Windows 11/installed-MSIX acceptance remain pending. The unsigned MSIX is for Store submission only.
+
+### Download
+
+[EXE installer](https://github.com/brandvoxx/snipsera/releases/download/v2.0.2/Snipsera-2.0.2-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v2.0.2/Snipsera-2.0.2-win-x64.zip) · [Source ZIP](https://github.com/brandvoxx/snipsera/releases/download/v2.0.2/Snipsera-2.0.2-source.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Checksums](https://github.com/brandvoxx/snipsera/releases/download/v2.0.2/SHA256SUMS.txt)
+
+Run the EXE installer, or extract the portable ZIP and open **Snipsera.exe**. Windows 11 x64 is required; .NET and the Visual C++ runtime that recording uses are included. Quit an older copy from its tray menu first.
 
 ## 2.0.1: New GitHub address
 
