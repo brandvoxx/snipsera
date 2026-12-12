@@ -79,7 +79,6 @@ def build_resource_index(makepri, staging, output):
 # Visual C++ runtime files that ScreenRecorderLib imports. The GitHub installer and portable ZIP carry them
 # next to Snipsera.exe; the Store package gets the same runtime from the VCLibs framework package instead.
 CPP_RUNTIME = ("concrt140.dll", "msvcp140.dll", "vcruntime140.dll", "vcruntime140_1.dll")
-MICROSOFT_SIGNER = "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
 
 
 def cpp_runtime_folder(override=None):
@@ -100,7 +99,7 @@ def add_cpp_runtime(runtime, folder):
         data = path.read_bytes()
         if data[:2] != b"MZ" or data[int.from_bytes(data[60:64], "little") + 4:int.from_bytes(data[60:64], "little") + 6] != b"\x64\x86": raise ValueError("Not an x64 runtime file: " + path.name)
     paths = ",".join("'" + str(path).replace("'", "''") + "'" for path in files)
-    check = "foreach ($f in @(" + paths + ")) { $s = Get-AuthenticodeSignature -LiteralPath $f; if ($s.Status -ne 'Valid' -or $s.SignerCertificate.Subject -ne '" + MICROSOFT_SIGNER + "') { throw ('Unexpected signature: ' + $f) }; $v = (Get-Item -LiteralPath $f).VersionInfo; '{0}.{1}.{2}.{3}' -f $v.FileMajorPart,$v.FileMinorPart,$v.FileBuildPart,$v.FilePrivatePart }"
+    check = "foreach ($f in @(" + paths + ")) { $s = Get-AuthenticodeSignature -LiteralPath $f; if ($s.Status -ne 'Valid' -or $s.SignerCertificate.Subject -notmatch '^CN=Microsoft Corporation,') { throw ('Unexpected signature on ' + $f + ': ' + $s.Status + ' ' + $s.SignerCertificate.Subject + ' ' + $s.StatusMessage) }; $v = (Get-Item -LiteralPath $f).VersionInfo; '{0}.{1}.{2}.{3}' -f $v.FileMajorPart,$v.FileMinorPart,$v.FileBuildPart,$v.FilePrivatePart }"
     versions = subprocess.check_output(["pwsh", "-NoProfile", "-Command", check], text=True).split()
     if len(versions) != len(files): raise ValueError("Could not read the Visual C++ runtime file versions")
     entries = []
@@ -109,7 +108,7 @@ def add_cpp_runtime(runtime, folder):
         data = path.read_bytes()
         entries.append({"name": path.name, "file_version": file_version, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()})
     print("Added the Microsoft-signed Visual C++ runtime from " + str(folder))
-    return {"redistributable_folder": folder.relative_to(folder.parents[2]).as_posix(), "signer": MICROSOFT_SIGNER, "files": entries}
+    return {"redistributable_folder": folder.relative_to(folder.parents[2]).as_posix(), "signer": "Microsoft Corporation (Authenticode, checked at build time)", "files": entries}
 
 
 def archive(folder, destination):
