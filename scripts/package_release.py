@@ -99,16 +99,16 @@ def add_cpp_runtime(runtime, folder):
         data = path.read_bytes()
         if data[:2] != b"MZ" or data[int.from_bytes(data[60:64], "little") + 4:int.from_bytes(data[60:64], "little") + 6] != b"\x64\x86": raise ValueError("Not an x64 runtime file: " + path.name)
     paths = ",".join("'" + str(path).replace("'", "''") + "'" for path in files)
-    check = "foreach ($f in @(" + paths + ")) { $s = Get-AuthenticodeSignature -LiteralPath $f; if ($s.Status -ne 'Valid' -or $s.SignerCertificate.Subject -notmatch '^CN=Microsoft Corporation,') { throw ('Unexpected signature on ' + $f + ': ' + $s.Status + ' ' + $s.SignerCertificate.Subject + ' ' + $s.StatusMessage) }; $v = (Get-Item -LiteralPath $f).VersionInfo; '{0}.{1}.{2}.{3}' -f $v.FileMajorPart,$v.FileMinorPart,$v.FileBuildPart,$v.FilePrivatePart }"
-    versions = subprocess.check_output(["pwsh", "-NoProfile", "-Command", check], text=True).split()
-    if len(versions) != len(files): raise ValueError("Could not read the Visual C++ runtime file versions")
+    check = "foreach ($f in @(" + paths + ")) { $s = Get-AuthenticodeSignature -LiteralPath $f; if ($s.Status -ne 'Valid' -or $s.SignerCertificate.Subject -notmatch ', O=Microsoft Corporation, L=Redmond, S=Washington, C=US$') { throw ('Unexpected signature on ' + $f + ': ' + $s.Status + ' ' + $s.SignerCertificate.Subject + ' ' + $s.StatusMessage) }; $v = (Get-Item -LiteralPath $f).VersionInfo; ('{0}.{1}.{2}.{3}' -f $v.FileMajorPart,$v.FileMinorPart,$v.FileBuildPart,$v.FilePrivatePart) + '|' + $s.SignerCertificate.Subject }"
+    results = [line.split("|", 1) for line in subprocess.check_output(["pwsh", "-NoProfile", "-Command", check], text=True).splitlines() if line.strip()]
+    if len(results) != len(files) or any(len(item) != 2 for item in results): raise ValueError("Could not read the Visual C++ runtime file versions")
     entries = []
-    for path, file_version in zip(files, versions):
+    for path, (file_version, signer) in zip(files, results):
         shutil.copy2(path, runtime / path.name)
         data = path.read_bytes()
-        entries.append({"name": path.name, "file_version": file_version, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()})
+        entries.append({"name": path.name, "file_version": file_version, "signer": signer, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()})
     print("Added the Microsoft-signed Visual C++ runtime from " + str(folder))
-    return {"redistributable_folder": folder.relative_to(folder.parents[2]).as_posix(), "signer": "Microsoft Corporation (Authenticode, checked at build time)", "files": entries}
+    return {"redistributable_folder": folder.relative_to(folder.parents[2]).as_posix(), "files": entries}
 
 
 def archive(folder, destination):
