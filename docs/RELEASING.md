@@ -46,6 +46,8 @@ Snipsera's own code is MIT-licensed. Include the root `LICENSE`, `THIRD-PARTY.md
 
 7. Run `python scripts/update_release_log.py`; it generates `RELEASES.md`, `CHANGELOG.md`, individual `releases/notes` and the marked README download block from the catalog pointers. Commit/push the updated catalog, curated notes, log and README. Verify the public repository, tagged source, release states and download links. Report the actual URLs and any pending native checks.
 
+8. Update snipsera.com the same day. In brandvoxx/snipsera-website, add the version to the top of the release notes page as a preview that links to its GitHub release, update any other page the release changes (Support, Features, homepage), then check, push and deploy. That repository's README section App releases lists the steps.
+
 The publisher requires Python 3.10+ and GitHub CLI. It uses GitHub CLI's existing authentication/environment; it does not print, collect or persist credentials. The application itself has no publishing dependency or network service.
 
 The publisher's offline regression checks can run without GitHub access:
@@ -85,3 +87,4 @@ The release policy chosen on 4 November 2026 is **GitHub preview first, official
 5. Set `verified_baseline` to the approved tag, clear `latest_preview` only if it points to that build, and clear old `latest` flags. A newer official release must never be replaced by an older one. Regenerate the public files and update README version/status language. Run the Python release checks and plan the exact existing artifacts through `publish_release.py` before the remote change.
 6. Verify the personal GitHub login and exact source tag. Use `gh release edit <existing-tag> --prerelease=false --latest=true --title <official-title> --notes-file <generated-note-file> --repo brandvoxx/snipsera`. This changes release metadata only; do not upload replacement assets or retag the source. Inspect state before resuming an uncertain write.
 7. Commit/push the catalog, generated notes/log and README using the personal identity. Run `publish_release.py --version <original-build-version> --verify-only`; verify GitHub Latest, owner/uploader attribution, source mapping, download hashes and the Store URL. Record completion and stop the approval follow-up.
+8. Update snipsera.com in the same session: mark the version Latest on the release notes page, mark the old Latest as Previous release and turn the one before that into a compact entry, adjust any page that still describes the preview, then check, push, deploy and confirm the live page.

@@ -27,3 +27,5 @@
 - Naming decision, 2026-11-21: new app versions, installer/download filenames and update version labels use plain numeric versions. Keep prerelease status in GitHub metadata until matching Store approval. Do not rename or replace older published preview-suffixed artifacts; retain exact internal versions for update comparisons and URLs.
 
 - Owner rename, 2026-12-08: the personal GitHub account was renamed from hooksha-DA7 to brandvoxx (same account, user ID 72675037). Owner name, commit identity, publisher, company name and copyright now use brandvoxx. Published releases keep their original metadata, filenames, bytes and hashes.
+
+- Website decision, 2026-12-12: every app release also updates snipsera.com, from the repository brandvoxx/snipsera-website. When a build goes out as a GitHub prerelease, add it to the release notes page as a preview the same day and update any other page the release changes. When Microsoft approves the matching Store update, mark it Latest on the site as part of the promotion. Deploy and check the live page each time. The website README's App releases section has the steps.
