@@ -45,8 +45,11 @@ var
 begin
   Result := RegQueryDWordValue(HKLM64, 'SOFTWARE\Microsoft\VisualStudio\14.0\VC\Runtimes\x64', 'Installed', Installed) and (Installed = 1);
   if not Result then
-    if MsgBox('Screen recording needs the Microsoft Visual C++ x64 runtime. Install it, then run this installer again. Open the official download page?', mbInformation, MB_YESNO) = IDYES then
+  begin
+    Log('Microsoft Visual C++ x64 runtime not found. Setup stops.');
+    if SuppressibleMsgBox('Screen recording needs the Microsoft Visual C++ x64 runtime. Install it, then run this installer again. Open the official download page?', mbInformation, MB_YESNO, IDNO) = IDYES then
       ShellExec('open', 'https://aka.ms/vs/17/release/vc_redist.x64.exe', '', '', SW_SHOWNORMAL, ewNoWait, ErrorCode);
+  end;
 end;
 
 procedure CurUninstallStepChanged(CurUninstallStep: TUninstallStep);
