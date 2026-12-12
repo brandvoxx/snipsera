@@ -1,5 +1,9 @@
 # Snipsera build status
 
+## 2.0.2 candidate: Visual C++ runtime included
+
+The GitHub installer and portable ZIP now carry the Microsoft-signed Visual C++ x64 runtime files that ScreenRecorderLib imports (`concrt140.dll`, `msvcp140.dll`, `vcruntime140.dll`, `vcruntime140_1.dll`). The build copies them from the Visual Studio redistributable folder, checks their Microsoft signatures and records their versions and hashes in `package-results.json`. Setup no longer checks for a separately installed runtime, so it installs unattended on a clean machine. winget's validation installs with dependencies skipped, and the 2.0.1 installer stopped there on its runtime prompt. The Store MSIX leaves these files out and keeps the `Microsoft.VCLibs.140.00.UWPDesktop` framework dependency. Candidate verification checks that every Visual C++ runtime import in the GitHub payload ships with it and that the MSIX carries none of these files. The Windows Sandbox kit no longer installs the runtime in the guest; it checks that the bundled files and the recorder library load from the installed folder. Pending: the hosted build, candidate verification and installer test for this source, Store submission and approval, and clean Windows 11 recording acceptance.
+
 ## 2.0.1 release: new GitHub address
 
 The GitHub account that owns Snipsera was renamed from hooksha-DA7 to brandvoxx on 2026-12-08. GitHub installations now check for updates at `https://api.github.com/repos/brandvoxx/snipsera/releases`, and the in-app source and licence links open `github.com/brandvoxx/snipsera`. GitHub answers the old API address with a redirect that the update client does not follow, so GitHub installations of 2.0.0 and earlier cannot see this update and need one manual download. The installer, executable and copyright now name brandvoxx as the publisher. Microsoft Store installations update through the Store and are not affected; the Store package identity is unchanged.
