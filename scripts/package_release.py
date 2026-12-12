@@ -76,6 +76,42 @@ def build_resource_index(makepri, staging, output):
     return {"name": "resources.pri", "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
 
 
+# Visual C++ runtime files that ScreenRecorderLib imports. The GitHub installer and portable ZIP carry them
+# next to Snipsera.exe; the Store package gets the same runtime from the VCLibs framework package instead.
+CPP_RUNTIME = ("concrt140.dll", "msvcp140.dll", "vcruntime140.dll", "vcruntime140_1.dll")
+MICROSOFT_SIGNER = "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+
+
+def cpp_runtime_folder(override=None):
+    if override: candidates = [override]
+    else:
+        vswhere = Path(os.environ.get("ProgramFiles(x86)", r"C:\Program Files (x86)")) / "Microsoft Visual Studio/Installer/vswhere.exe"
+        if not vswhere.is_file(): raise FileNotFoundError("Visual Studio Installer was not found; pass --cpp-runtime with a Microsoft.VC14x.CRT folder")
+        roots = subprocess.check_output([str(vswhere), "-products", "*", "-requires", "Microsoft.VisualStudio.Component.VC.Redist.14.Latest", "-property", "installationPath"], text=True).splitlines()
+        candidates = [folder for root in roots if root.strip() for folder in (Path(root.strip()) / "VC/Redist/MSVC").glob("14.*/x64/Microsoft.VC14*.CRT")]
+    usable = [folder for folder in candidates if all((folder / name).is_file() for name in CPP_RUNTIME)]
+    if not usable: raise FileNotFoundError("No Visual C++ x64 redistributable folder contains " + ", ".join(CPP_RUNTIME))
+    return max(usable, key=lambda folder: tuple(int(part) for part in re.findall(r"\d+", folder.parent.parent.name)))
+
+
+def add_cpp_runtime(runtime, folder):
+    files = [folder / name for name in CPP_RUNTIME]
+    for path in files:
+        data = path.read_bytes()
+        if data[:2] != b"MZ" or data[int.from_bytes(data[60:64], "little") + 4:int.from_bytes(data[60:64], "little") + 6] != b"\x64\x86": raise ValueError("Not an x64 runtime file: " + path.name)
+    paths = ",".join("'" + str(path).replace("'", "''") + "'" for path in files)
+    check = "foreach ($f in @(" + paths + ")) { $s = Get-AuthenticodeSignature -LiteralPath $f; if ($s.Status -ne 'Valid' -or $s.SignerCertificate.Subject -ne '" + MICROSOFT_SIGNER + "') { throw ('Unexpected signature: ' + $f) }; $v = (Get-Item -LiteralPath $f).VersionInfo; '{0}.{1}.{2}.{3}' -f $v.FileMajorPart,$v.FileMinorPart,$v.FileBuildPart,$v.FilePrivatePart }"
+    versions = subprocess.check_output(["pwsh", "-NoProfile", "-Command", check], text=True).split()
+    if len(versions) != len(files): raise ValueError("Could not read the Visual C++ runtime file versions")
+    entries = []
+    for path, file_version in zip(files, versions):
+        shutil.copy2(path, runtime / path.name)
+        data = path.read_bytes()
+        entries.append({"name": path.name, "file_version": file_version, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()})
+    print("Added the Microsoft-signed Visual C++ runtime from " + str(folder))
+    return {"redistributable_folder": folder.relative_to(folder.parents[2]).as_posix(), "signer": MICROSOFT_SIGNER, "files": entries}
+
+
 def archive(folder, destination):
     entries = [{"path": p.relative_to(folder).as_posix(), "sha256": hashlib.sha256(p.read_bytes()).hexdigest(), "bytes": p.stat().st_size} for p in sorted(folder.rglob("*")) if p.is_file()]
     (folder / "manifest-sha256.json").write_text(json.dumps(entries, indent=2) + "\n", encoding="utf-8")
@@ -106,6 +142,7 @@ def main():
     parser.add_argument("--expected-publisher", help="Exact approved certificate subject for signed application files")
     parser.add_argument("--inno", type=Path, default=ROOT / ".tools/packaging/inno/ISCC.exe")
     parser.add_argument("--makeappx", type=Path, default=ROOT / ".tools/packaging/windows-sdk-buildtools/bin/10.0.28000.0/x64/makeappx.exe")
+    parser.add_argument("--cpp-runtime", type=Path, help="Microsoft.VC14x.CRT x64 folder from a Visual Studio redistributable; found with vswhere when omitted")
     args = parser.parse_args()
     if bool(args.signed_apps) != bool(args.expected_publisher): parser.error("Signed applications require the expected certificate subject")
     makepri = args.makeappx.resolve().with_name("makepri.exe")
@@ -131,6 +168,7 @@ def main():
     for name in ("README.md", "CHANGELOG.md", "RELEASES.md", "BUILD-STATUS.md", "LICENSE", "THIRD-PARTY.md", "PRIVACY.md", "SUPPORT.md", "recording-dependencies.json"):
         shutil.copy2(ROOT / name, runtime / name)
     shutil.copytree(ROOT / "docs", runtime / "docs")
+    cpp_runtime = add_cpp_runtime(runtime, cpp_runtime_folder(args.cpp_runtime))
     source = output / f"Snipsera-{version}-source"
     source.mkdir()
     for path in source_files():
@@ -138,7 +176,7 @@ def main():
     for folder in (source, runtime): archive(folder, output / (folder.name + ".zip"))
     subprocess.run([str(args.inno.resolve()), f"/DAppDir={runtime}", f"/DReleaseVersion={version}", f"/DOutputDir={output}", str(ROOT / "packaging/Snipsera.iss")], check=True)
     msix_root = output / "msix-staging"
-    shutil.copytree(runtime, msix_root)
+    shutil.copytree(runtime, msix_root, ignore=lambda folder, names: [name for name in names if Path(folder) == runtime and name in CPP_RUNTIME])
     (msix_root / "Assets").mkdir()
     for image in store_images(): shutil.copy2(image, msix_root / "Assets" / image.name)
     manifest.write(msix_root / "AppxManifest.xml", encoding="utf-8", xml_declaration=True)
@@ -153,6 +191,7 @@ def main():
     commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip() if (ROOT / ".git").exists() else None
     receipt = {"version": version, "msix_version": msix_version, "source_commit": commit, "source_ref": os.environ.get("GITHUB_REF"), "identity_kind": suffix, "identity": details, "signing": "Application files signed; installer and MSIX not yet signed." if args.signed_apps else "Unsigned candidates; SignPath and Store certification pending.", "acceptance": "Package creation only; installation, upgrade, uninstall and packaged runtime acceptance pending.", "artifacts": artifacts}
     receipt["resource_index"] = resource_index
+    receipt["cpp_runtime"] = cpp_runtime
     (output / "package-results.json").write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(receipt, indent=2))
 

@@ -30,7 +30,7 @@ Microsoft restricts starting and stopping Focus sessions through its public API 
 
 ## Requirements and limits
 
-- Windows 11 x64 and the [Visual C++ x64 runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe). Current Snipsera packages include .NET. Windows N/KN installations also need Media Foundation through the Media Feature Pack.
+- Windows 11 x64. Snipsera packages include .NET and the Visual C++ runtime the recorder uses; the GitHub installer and portable ZIP carry it next to Snipsera.exe, and Microsoft Store installs it with the Store package. Windows N/KN installations also need Media Foundation through the Media Feature Pack.
 - Extract the entire download. Keep `ScreenRecorderLib.dll` and the complete `encoder` folder alongside Snipsera's original runtime files.
 - Keep a region inside one display. Choose a smaller output resolution for sources larger than the encoder permits. Protected content or a locked desktop may produce black frames or a capture error.
 - Window mode records the selected window. Choose display/area mode when you also need separate windows or dialogs.

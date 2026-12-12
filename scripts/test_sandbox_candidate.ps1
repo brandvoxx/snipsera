@@ -6,15 +6,11 @@ $export = 'C:\SnipseraResults'
 if (Test-Path -LiteralPath $run) { throw 'Use a fresh Sandbox session.' }
 $null = New-Item -ItemType Directory -Path $run
 $checks = [Collections.Generic.List[string]]::new()
-$result = [ordered]@{status='failed'; platform=[Environment]::OSVersion.VersionString; checks=@(); limits=@('No microphone or host audio access; no recording, scrolling or MSIX acceptance claim')}
+$result = [ordered]@{status='failed'; platform=[Environment]::OSVersion.VersionString; checks=@(); limits=@('No microphone or host audio access; the recorder library is loaded but no recording, scrolling or MSIX acceptance is claimed')}
 try {
     Copy-Item -Path 'C:\SnipseraInput\*' -Destination $run
-    $vcRuntime = Join-Path $run 'vc_redist.x64.exe'
-    $vcHash = (Get-Content -LiteralPath (Join-Path $run 'vc-runtime.sha256') -Raw).Trim()
-    if ((Get-FileHash -LiteralPath $vcRuntime -Algorithm SHA256).Hash -ne $vcHash) { throw 'VC runtime hash mismatch.' }
-    $prerequisite = Start-Process -FilePath $vcRuntime -ArgumentList '/install','/quiet','/norestart' -WindowStyle Hidden -Wait -PassThru
-    if ($prerequisite.ExitCode -notin @(0,3010)) { throw "VC runtime installation failed: $($prerequisite.ExitCode)" }
-    $checks.Add('Host-verified Microsoft VC runtime installed inside the disposable guest')
+    if (Test-Path -LiteralPath 'HKLM:\SOFTWARE\Microsoft\VisualStudio\14.0\VC\Runtimes\x64') { throw 'This guest already has the Visual C++ runtime installed.' }
+    $checks.Add('Guest has no installed Visual C++ runtime')
     $receipt = Get-Content -LiteralPath (Join-Path $run 'package-results.json') -Raw | ConvertFrom-Json
     $result['source_commit'] = $receipt.source_commit
     $result['version'] = $receipt.version
@@ -43,6 +39,14 @@ try {
         if (-not (Test-Path -LiteralPath $target) -or (Get-FileHash -LiteralPath $target).Hash -ne (Get-FileHash -LiteralPath $file.FullName).Hash) { throw "Installed file mismatch: $relative" }
     }
     $checks.Add('Every installed file matches the portable payload')
+    Add-Type -Namespace SnipseraSandbox -Name Native -MemberDefinition '[DllImport("kernel32.dll", SetLastError = true, CharSet = CharSet.Unicode)] public static extern IntPtr LoadLibraryEx(string path, IntPtr file, uint flags);'
+    $runtimeFiles = @('vcruntime140.dll','vcruntime140_1.dll','msvcp140.dll','concrt140.dll')
+    foreach ($name in $runtimeFiles) { if ([SnipseraSandbox.Native]::LoadLibraryEx((Join-Path $installed $name), [IntPtr]::Zero, 8) -eq [IntPtr]::Zero) { throw "Bundled $name did not load: $([Runtime.InteropServices.Marshal]::GetLastWin32Error())" } }
+    $runtimeModules = @((Get-Process -Id $PID).Modules | Where-Object { $_.ModuleName -in $runtimeFiles })
+    if ($runtimeModules.Count -ne $runtimeFiles.Count -or @($runtimeModules | Where-Object { -not $_.FileName.StartsWith($installed + '\', [StringComparison]::OrdinalIgnoreCase) }).Count) { throw 'The Visual C++ runtime did not load from the installed folder.' }
+    $recorder = [SnipseraSandbox.Native]::LoadLibraryEx((Join-Path $installed 'ScreenRecorderLib.dll'), [IntPtr]::Zero, 8)
+    if ($recorder -eq [IntPtr]::Zero -and [Runtime.InteropServices.Marshal]::GetLastWin32Error() -eq 126) { throw 'The recorder library is missing a native dependency.' }
+    $checks.Add('Bundled Visual C++ runtime and recorder library load from the installed folder')
     $fixture = Start-Process -FilePath (Join-Path $installed 'Snipsera.exe') -ArgumentList '--fixture' -WindowStyle Hidden -PassThru
     try {
         $null = $fixture.WaitForInputIdle(15000)

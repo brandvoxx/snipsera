@@ -7,14 +7,14 @@ The hosted release workflow tests installation, reinstall, an increasing-version
 On a Windows 11 Pro/Enterprise host with Windows Sandbox already enabled, prepare a private kit from a verified candidate:
 
 ```powershell
-./scripts/prepare_sandbox_test.ps1 -Candidate .tools/final-candidate -Output .tools/windows-sandbox-test -VCRuntime .tools/vc_redist.x64.exe
+./scripts/prepare_sandbox_test.ps1 -Candidate .tools/final-candidate -Output .tools/windows-sandbox-test
 ```
 
 Review the generated `Snipsera-test.wsb`, then open it. The generator does not enable Windows features, request administrator access, restart Windows or launch the Sandbox. Enabling Windows Sandbox may require an administrator and a Windows restart; complete that separately.
 
-Download the [Microsoft Visual C++ x64 runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe) from Microsoft first. The kit generator requires its valid Microsoft signature and records its hash. The runtime is installed only inside the disposable guest.
+The guest does not install the Microsoft Visual C++ runtime. The kit checks that the guest has no system copy, that the installed folder carries the bundled runtime files, and that the recorder library and its runtime load from the installed folder.
 
-The kit maps only its input folder read-only and an empty results folder writable. Networking, host clipboard, microphone, camera and printer redirection are disabled. It copies reviewed packages into the disposable guest, checks their hashes, installs and reinstalls the EXE, compares every installed file, launches the synthetic WPF fixture, then uninstalls. No host account folders or capture history are mapped. The results folder receives a JSON receipt and installer logs. Do not describe a prepared kit as a passed test.
+The kit maps only its input folder read-only and an empty results folder writable. Networking, host clipboard, microphone, camera and printer redirection are disabled. It copies reviewed packages into the disposable guest, checks their hashes, installs and reinstalls the EXE, compares every installed file, loads the recorder library with the bundled runtime, launches the synthetic WPF fixture, then uninstalls. No host account folders or capture history are mapped. The results folder receives a JSON receipt and installer logs. Do not describe a prepared kit as a passed test.
 
 ## Interactive acceptance before a public release
 

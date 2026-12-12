@@ -16,6 +16,6 @@ The personal repository is [brandvoxx/snipsera](https://github.com/brandvoxx/sni
 
 The Microsoft Store name was reserved on 2 November 2026 under the personal publisher. Product ID: **9NFL9VHL8GKV**. The assigned package identity is recorded in `packaging/store-identity.json`. The product is a draft; reservation is not publication, certification or signing.
 
-EXE and MSIX candidates are prepared by `publish.ps1`. The installer includes .NET; the Visual C++ x64 runtime remains a prerequisite for recording. See [distribution](DISTRIBUTION.md) for setup and signing status. Unsigned MSIX submission files are not public installable downloads.
+EXE and MSIX candidates are prepared by `publish.ps1`. The installer includes .NET and, from 2.0.2, the Visual C++ runtime that recording uses. See [distribution](DISTRIBUTION.md) for setup and signing status. Unsigned MSIX submission files are not public installable downloads.
 
 Domain registration and trademark clearance are separate from changing the software name. No registration or legal clearance is implied by the app or repository rename.

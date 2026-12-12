@@ -1,11 +1,36 @@
 """Check package identities and source boundaries before invoking Windows tooling."""
 import importlib.util
+import struct
+import sys
 import unittest
 from pathlib import Path
 
 SPEC = importlib.util.spec_from_file_location("package_release", Path(__file__).resolve().parents[1] / "scripts/package_release.py")
 PACKAGE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(PACKAGE)
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import verify_candidate
+
+
+def minimal_pe(imported):
+    """A one-section PE32+ image whose import table names the given DLLs."""
+    names = b"".join(name.encode() + b"\0" for name in imported)
+    descriptors = 20 * (len(imported) + 1)
+    section = bytearray(descriptors) + names
+    offset = descriptors
+    for index, name in enumerate(imported):
+        struct.pack_into("<I", section, 20 * index + 12, 0x1000 + offset)
+        offset += len(name) + 1
+    header = bytearray(0x200)
+    header[:2] = b"MZ"
+    struct.pack_into("<I", header, 60, 64)
+    header[64:68] = b"PE\0\0"
+    struct.pack_into("<HHIIIHH", header, 68, 0x8664, 1, 0, 0, 0, 240, 0x22)
+    struct.pack_into("<H", header, 88, 0x20B)
+    struct.pack_into("<I", header, 88 + 108, 16)
+    struct.pack_into("<II", header, 88 + 112 + 8, 0x1000, descriptors)
+    struct.pack_into("<8sIIII", header, 88 + 240, b".idata", len(section), 0x1000, len(section), 0x200)
+    return bytes(header) + bytes(section)
 
 
 class PackagingChecks(unittest.TestCase):
@@ -41,6 +66,17 @@ class PackagingChecks(unittest.TestCase):
         identity = {"name": "Example.Snipsera", "publisher": "CN=example", "publisher_display_name": "Example"}
         for version in ("0.7.0.0", "1.0.0.1", "1.0.0-preview.1", "1.65536.0.0"):
             with self.subTest(version=version), self.assertRaises(ValueError): PACKAGE.package_manifest(identity, version)
+
+    def test_github_payload_carries_the_recorder_cpp_runtime(self):
+        self.assertEqual(PACKAGE.CPP_RUNTIME, ("concrt140.dll", "msvcp140.dll", "vcruntime140.dll", "vcruntime140_1.dll"))
+        self.assertNotIn("InitializeSetup", (PACKAGE.ROOT / "packaging/Snipsera.iss").read_text(encoding="utf-8"), "Setup must not stop on a prerequisite check")
+
+    def test_import_reader_finds_cpp_runtime_imports(self):
+        imports = verify_candidate.pe_imports(minimal_pe(["KERNEL32.dll", "VCRUNTIME140.dll", "MSVCP140.dll"]))
+        self.assertEqual(imports, {"kernel32.dll", "vcruntime140.dll", "msvcp140.dll"})
+        self.assertEqual({name for name in imports if verify_candidate.CPP_RUNTIME_IMPORT.fullmatch(name)}, {"vcruntime140.dll", "msvcp140.dll"})
+        self.assertIsNone(verify_candidate.CPP_RUNTIME_IMPORT.fullmatch("vcruntime140_cor3.dll"))
+        self.assertEqual(verify_candidate.pe_imports(b"not a program"), set())
 
     def test_source_package_includes_build_assets_and_excludes_private_work(self):
         paths = {p.relative_to(PACKAGE.ROOT).as_posix() for p in PACKAGE.source_files()}

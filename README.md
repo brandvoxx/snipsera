@@ -29,7 +29,7 @@
 [Get Snipsera from Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) · [Download Snipsera (2.0.1)](https://github.com/brandvoxx/snipsera/releases/download/v2.0.1/Snipsera-2.0.1-setup-win-x64.exe) · [Portable ZIP](https://github.com/brandvoxx/snipsera/releases/download/v2.0.1/Snipsera-2.0.1-win-x64.zip) · [All releases](RELEASES.md)
 <!-- FRAMELET_DOWNLOADS_END -->
 
-**Microsoft Store** is the simplest way to install and keep Snipsera updated. The **EXE installer** from GitHub includes .NET; screen recording needs the [Microsoft Visual C++ x64 runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe), and setup offers it if it's missing. For the portable version, extract the whole ZIP and open **Snipsera.exe**.
+**Microsoft Store** is the simplest way to install and keep Snipsera updated. The **EXE installer** from GitHub includes .NET and the Microsoft Visual C++ runtime that screen recording uses, so there's nothing else to install. For the portable version, extract the whole ZIP and open **Snipsera.exe**.
 
 The GitHub EXE and portable ZIP are unsigned, so Windows may warn you when you download or start them ([signing status](docs/CODE-SIGNING.md)). New GitHub versions are marked as previews until the matching Microsoft Store update is approved.
 

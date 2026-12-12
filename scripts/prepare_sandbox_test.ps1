@@ -1,4 +1,4 @@
-param([Parameter(Mandatory)][string]$Candidate,[Parameter(Mandatory)][string]$Output,[Parameter(Mandatory)][string]$VCRuntime)
+param([Parameter(Mandatory)][string]$Candidate,[Parameter(Mandatory)][string]$Output)
 $ErrorActionPreference = 'Stop'
 $root = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $destination = [IO.Path]::GetFullPath($Output)
@@ -7,9 +7,6 @@ if (Test-Path -LiteralPath $destination) { throw 'Choose a fresh kit folder.' }
 $Candidate = [IO.Path]::GetFullPath($Candidate)
 python (Join-Path $PSScriptRoot 'verify_candidate.py') --candidate $Candidate
 if ($LASTEXITCODE -ne 0) { throw 'Candidate verification failed.' }
-$VCRuntime = [IO.Path]::GetFullPath($VCRuntime)
-$signature = Get-AuthenticodeSignature -LiteralPath $VCRuntime
-if ($signature.Status -ne 'Valid' -or $signature.SignerCertificate.Subject -notmatch '^CN=Microsoft Corporation,') { throw 'Use the signed Microsoft Visual C++ x64 runtime from its official download.' }
 $receipt = Get-Content -LiteralPath (Join-Path $Candidate 'package-results.json') -Raw | ConvertFrom-Json
 $inputDirectory = Join-Path $destination 'input'
 $outputDirectory = Join-Path $destination 'results'
@@ -18,8 +15,6 @@ foreach ($name in @('package-results.json',('Snipsera-' + $receipt.version + '-s
     Copy-Item -LiteralPath (Join-Path $Candidate $name) -Destination $inputDirectory
 }
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'test_sandbox_candidate.ps1') -Destination (Join-Path $inputDirectory 'bootstrap.ps1')
-Copy-Item -LiteralPath $VCRuntime -Destination (Join-Path $inputDirectory 'vc_redist.x64.exe')
-(Get-FileHash -LiteralPath $VCRuntime -Algorithm SHA256).Hash | Set-Content -LiteralPath (Join-Path $inputDirectory 'vc-runtime.sha256') -Encoding ascii
 $inputXml = [Security.SecurityElement]::Escape($inputDirectory)
 $outputXml = [Security.SecurityElement]::Escape($outputDirectory)
 @"

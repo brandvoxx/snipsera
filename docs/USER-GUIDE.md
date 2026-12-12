@@ -6,7 +6,7 @@ These instructions cover **Snipsera 2.0.1**, the current official release, inclu
 
 ## Run
 
-Install Snipsera from [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV), or run the GitHub EXE installer. For a portable download, extract the entire ZIP and open **Snipsera.exe**. These new packages include .NET. Screen recording also requires the [Visual C++ x64 runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe). No account or cloud service is needed to use the app.
+Install Snipsera from [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV), or run the GitHub EXE installer. For a portable download, extract the entire ZIP and open **Snipsera.exe**. These packages include .NET and the Visual C++ runtime that screen recording uses. No account or cloud service is needed to use the app.
 
 Historical Framelet downloads use **Framelet.exe** and require the .NET 10 Desktop Runtime x64. Close earlier copies through their tray menu before launching a new build. New projects use `.snipsera`; legacy `.framelet` projects continue to open.
 
