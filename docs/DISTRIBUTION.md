@@ -8,6 +8,7 @@ Decision: 2026-11-02. Future delivered versions must produce both an EXE install
 | --- | --- | --- |
 | Personal GitHub releases | EXE installer | SignPath Foundation is the selected signing route, subject to project acceptance and a configured trusted build. |
 | Microsoft Store | MSIX | Microsoft signs accepted Store packages and provides Store updates. |
+| winget community repository | Manifest `brandvoxx.Snipsera` that points at the GitHub EXE installer | winget runs the same unsigned GitHub installer silently for the current user. Each new version needs its own manifest pull request. |
 
 These channels have separate approval processes. Neither is enrolled or approved merely by recording this decision. A Store signature does not sign the EXE downloaded from GitHub. An unsigned MSIX prepared for Store submission is not a directly installable public download.
 
@@ -47,6 +48,8 @@ From 2.0.2 the EXE and portable payload include .NET and the Microsoft-signed Vi
 The Store MSIX declares `Microsoft.VCLibs.140.00.UWPDesktop` version `14.0.33321.0` or later so Microsoft Store can install the recorder's C++ runtime dependency. The minimum comes from Microsoft's signed x64 Desktop framework package, whose exports were checked against the native recorder's imported C++ symbols. This dependency declaration does not replace final clean Windows 11 and packaged-recording acceptance. Sideload tests must install the Microsoft framework separately. See [Microsoft's desktop packaging guidance](https://learn.microsoft.com/en-us/windows/msix/desktop/desktop-to-uwp-prepare).
 
 ## Current setup status
+
+Package managers, 2026-12-12: the winget manifest for `brandvoxx.Snipsera` 2.0.2 ([pull request 503480](https://github.com/microsoft/winget-pkgs/pull/503480)) passed winget's installation validation and waits for a community moderator to approve it. Auto-merge is on, so it publishes once approved. The 2.0.1 manifest failed validation because winget's test skips dependencies and the 2.0.1 installer stopped on its Visual C++ runtime prompt. 2.0.2 includes the runtime and installs unattended. Until the pull request merges, `winget install brandvoxx.Snipsera` does not find the package, so the website's install section adds winget only after that. A Chocolatey package for 2.0.2 is prepared but not pushed, and Scoop was not submitted.
 
 Snipsera **1.0.7** is the official GitHub release, with layered screenshot previews, reopening dismissed captures, clearing unpinned previews and optional dismissal after sharing. Partner Center confirmed that Store Submission 6 (`1152921505702444831`), MSIX **1.0.7.0**, passed certification and is available in Microsoft Store on 19 November 2026. The matching GitHub build/tag `v1.0.7-preview.2` is official/Latest with its existing source, filenames, bytes and hashes. The uploaded MSIX SHA256 is `577274a9225f499ca2fe2cdf1fb89eb4c44a8f87b32d711c9afc59e4a22961cf`. GitHub installers remain unsigned. Live desktop/input, native layered-card interaction, frosted-glass/mixed-DPI appearance, sign-in startup, notification delivery, Store APIs and final Windows 11/installed-MSIX acceptance remain pending.
 
