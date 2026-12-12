@@ -1642,7 +1642,7 @@
         ]
       },
       "notice": "**Preview with an unsigned GitHub installer and portable ZIP.** Windows may warn when downloading or starting them. This build stays a preview until Microsoft approves its matching 2.0.2 update. The [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) offers the current approved version. Store signing does not sign the GitHub installer. Live desktop capture/input, Chrome scrolling, native drag-and-drop, clipboard transfer, material/DPI appearance and final clean Windows 11/installed-MSIX acceptance remain pending. The unsigned MSIX is for Store submission only.",
-      "verification": "The hosted workflow built the exact EXE, MSIX and source candidates, ran the focused release checks, verified contents and source parity, confirmed that every Visual C++ runtime import in the portable payload ships with it and that the MSIX carries none of those files, and tested install, upgrade and startup cleanup on a fresh Windows runner. The downloaded candidates matched the workflow artifact digest and their checksum list, 63 Python release checks passed, and on Windows 11 the recorder library loaded with all four runtime files taken from the portable folder.",
+      "verification": "The hosted workflow built the exact EXE, MSIX and source candidates, ran the focused release checks, verified contents and source parity, confirmed that every Visual C++ runtime import in the portable payload ships with it and that the MSIX carries none of those files, and tested install, upgrade and startup cleanup on a fresh Windows runner. The downloaded candidates matched the workflow artifact digest and their checksum list, 63 Python release checks passed, and on Windows 11 the recorder library loaded with all four runtime files taken from the portable folder. Partner Center validated the MSIX in Submission 11.",
       "signing_status": "unsigned-preview",
       "source_commit": "41ac6d17f137a3c746dc4c4bd935b42f1911c8f3",
       "build_workflow": "https://github.com/brandvoxx/snipsera/actions/runs/48938384833",
@@ -1673,6 +1673,18 @@
         "name": "Snipsera-2.0.2.msix",
         "bytes": 159055643,
         "sha256": "6f8d087467b7e39e2adf0e494fd9cd09305355300920325c6280c0c78dbd3d74"
+      },
+      "store_submission_status": {
+        "status": "in-certification",
+        "stage": "certification",
+        "product_id": "9NFL9VHL8GKV",
+        "submission_id": "1152921505702685287",
+        "submission_number": 11,
+        "package_version": "2.0.2.0",
+        "verified_date": "2026-12-12",
+        "publishing": "automatic after certification",
+        "source_url": "https://partner.microsoft.com/en-us/dashboard/products/9NFL9VHL8GKV/overview",
+        "submitted_date": "2026-12-12"
       },
       "store_url": "https://apps.microsoft.com/detail/9NFL9VHL8GKV"
     }
