@@ -4,7 +4,7 @@
 
 ## 2.0.2 — 2026-12-12
 
-Preview. The GitHub installer and portable ZIP now include the Microsoft Visual C++ runtime that screen recording uses, so there's nothing else to install.
+Release. The GitHub installer and portable ZIP now include the Microsoft Visual C++ runtime that screen recording uses, so there's nothing else to install.
 
 ### Improved
 
@@ -14,7 +14,7 @@ Preview. The GitHub installer and portable ZIP now include the Microsoft Visual 
 
 - Silent installs of the GitHub installer, including installs through package managers such as winget, no longer wait on a hidden prompt when the Visual C++ runtime is missing.
 
-**Preview with an unsigned GitHub installer and portable ZIP.** Windows may warn when downloading or starting them. This build stays a preview until Microsoft approves its matching 2.0.2 update. The [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV) offers the current approved version. Store signing does not sign the GitHub installer. Live desktop capture/input, Chrome scrolling, native drag-and-drop, clipboard transfer, material/DPI appearance and final clean Windows 11/installed-MSIX acceptance remain pending. The unsigned MSIX is for Store submission only.
+**The GitHub installer and portable ZIP are unsigned.** Windows may warn when downloading or starting them. The matching update is available from [Microsoft Store](https://apps.microsoft.com/detail/9NFL9VHL8GKV). Store signing does not sign the GitHub installer. Live desktop capture/input, Chrome scrolling, native drag-and-drop, clipboard transfer, material/DPI appearance and final clean Windows 11/installed-MSIX acceptance remain pending. The unsigned MSIX is for Store submission only.
 
 ## 2.0.1 — 2026-12-11
 
